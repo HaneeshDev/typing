@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1E0555, #4A1B9D);
+    font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Timer */
+.timer{
+    position: absolute;
+    top: 2rem;
+    font-size: 3.5rem;
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0px 4px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Main Card */
+.container{
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 2rem;
+    width: 700px;
+    max-width: 90%;
+    box-shadow:
+        0 4px 20px rgba(0, 0, 0, 0.2),
+        0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+    color: #fff;
+}
+
+/* Quote Display */
+.quote-display{
+    margin-bottom: 1.2rem;
+    line-height: 1.8;
+    font-size: 1.3rem;
+    letter-spacing: 0.4px;
+    font-weight: 400;
+}
+
+/* Input box */
+.quote-input{
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    outline: none;
+    width: 100%;
+    height: 8rem;
+    padding: 1rem;
+    font-size: 1rem;
+    color: #fff;
+    border-radius: 12px;
+    resize: none;
+    transition: all 0.3s ease;
+}
+
+.quote-input:focus{
+    border-color: #F0DB4F;
+    box-shadow: 0 0 12px rgba(240, 219, 79, 0.4);
+}
+
+/* Correct / Incorrect */
+.correct{
+    color: #4CE27A; /* soft neon green */
+    font-weight: 600;
+}
+
+.incorrect{
+    color: #FF5E79; /* modern pastel red */
+    text-decoration: underline;
+}
